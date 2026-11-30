@@ -1,3 +1,3 @@
 # 03 Informe
 
-Coloca aquí el informe del proyecto en Word y/o PDF.
+S e coloco los archivos del informe y el archivo de medición del proyecto en formato pdf.
