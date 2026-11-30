@@ -1,3 +1,3 @@
-# 04 Anexos
+# 04 Google Colab
 
-Coloca aquí los anexos, tablas, evidencias y capturas.
+Se coloco aquí todo los archivos del desarrollo del proyecto en el Google Colab.
